@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Set `certifi>=2026.10.18` and `anyio>=4.14.2` floors in the MCP server and root requirements, and `certifi>=2026.10.18` on the `case-uco[validation]` extra, so installs pick up upstream security fixes.
+
 ## [1.34.0] - 2026-11-14
 
 Validation and the critic now say which node and constraint failed, and `validate()` no longer fails on informational results. Investigation routing matches keywords on word boundaries and requires only the extensions the text supports. `process_document_file` keeps whole money amounts, returns per-document sidecar paths, and can record where and when a document was captured. Most of these fixes answer issues reported by @mrinaalr.

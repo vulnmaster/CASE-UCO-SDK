@@ -5,3 +5,8 @@ fastmcp==3.4.10
 pypdf==7.0.1
 # Recipe-execution manifest validation (CQ-07).
 jsonschema>=4.0.0
+
+# Floors so the resolver picks up upstream security fixes in anyio and
+# certifi (brought in by fastmcp).
+anyio>=4.14.2
+certifi>=2026.10.18

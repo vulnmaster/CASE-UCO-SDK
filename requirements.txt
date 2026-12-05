@@ -14,6 +14,10 @@ case-utils>=0.18.0
 
 # MCP server — pinned to FastMCP 3.4.10 (Context.sample string/SamplingMessage API)
 fastmcp==3.4.10
+# Floors so the resolver picks up upstream security fixes in anyio and
+# certifi (brought in by fastmcp, and by case-utils via requests).
+anyio>=4.14.2
+certifi>=2026.10.18
 
 # Dev / testing
 pytest>=7.0.0
