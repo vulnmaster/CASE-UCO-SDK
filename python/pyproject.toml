@@ -23,7 +23,12 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-validation = ["case-utils>=0.18.0"]
+validation = [
+    "case-utils>=0.18.0",
+    # Floor so the resolver picks up upstream security fixes in certifi
+    # (brought in by case-utils via requests).
+    "certifi>=2026.10.18",
+]
 dev = ["pytest>=7.0.0", "mypy>=1.0,<2.5"]
 
 [project.urls]
