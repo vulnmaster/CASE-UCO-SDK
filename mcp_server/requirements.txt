@@ -2,6 +2,6 @@
 fastmcp==3.4.10
 # PDF text extraction fallback for the document processor (used when the
 # poppler `pdftotext` CLI is not installed). Pure-Python; offline-safe.
-pypdf==7.0.1
+pypdf==7.2.0
 # Recipe-execution manifest validation (CQ-07).
 jsonschema>=4.0.0
